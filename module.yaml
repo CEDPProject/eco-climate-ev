@@ -1,0 +1,22 @@
+# ENVIRONMENT: working, develop
+ENVIRONMENT: develop
+BASE_OUTPUT_PATH: ./city_demand_data/
+OUTPUT_PATH: ../json_data/demand/
+MOVE_PATH: ./move_temp/
+LOG:
+  LOG_CONFIG_PATH: ./logcls/logging.conf
+  LOG_PATH: ./log/
+TRAIN_CONFIG:
+  PATH:
+    DATA_PATH: ./data/
+    OUTPUT_PATH: ./demand_data/
+    CHARGER_PATH: ./data/row_data/
+  FILE_NAME:
+    PEOPLE: people_count_230427.csv
+    CAR: car_update230420.csv
+    ALL_STATION: full_station.csv
+    USED_STATION: can_use_full_station_df_230424.csv
+    CITY_NUM: city_num.csv
+  HYPER_PARAMETER:
+    HIGH_PERCENT: 95
+    SLOW_TO_FAST: 3.5
